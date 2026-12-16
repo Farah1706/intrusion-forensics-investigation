@@ -1,0 +1,5 @@
+Single authorized firewall check from 192.168.77.10:41444 to 192.168.77.20:40480.
+Kali start UTC 2026-11-21T16:09:56Z
+curl exit 28
+Kali end UTC 2026-11-21T16:10:01Z
+curl: (28) Connection timed out after 5001 milliseconds

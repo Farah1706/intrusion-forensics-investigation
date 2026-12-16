@@ -1,0 +1,68 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261114222839
+Username: CSC404-WIN\labadmin
+RunAs User: CSC404-WIN\labadmin
+Configuration Name: 
+Machine: CSC404-WIN (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File D:\configure-project.ps1
+Process ID: 9120
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\CSC404\setup-log.txt
+Wireshark installer exit code = 0
+The command was successfully executed.
+System audit policy
+Category/Subcategory                      Setting
+Logon/Logoff
+  Logon                                   Success and Failure
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  EventLog           Windows Event Log
+
+TimeCreated : 11/14/2026 10:33:23 PM
+Id          : 5379
+
+csc404-win
+
+InterfaceAlias : Ethernet
+IPAddress      : 192.168.77.20
+
+
+InterfaceAlias : Loopback Pseudo-Interface 1
+IPAddress      : 127.0.0.1
+
+
+Name    : Domain
+Enabled : True
+
+
+Name    : Private
+Enabled : True
+
+
+Name    : Public
+Enabled : True
+
+
+AMServiceEnabled          : True
+AntivirusEnabled          : True
+RealTimeProtectionEnabled : True
+
+
+Name    : morgan.vale
+Enabled : True
+
+TShark (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).
+**********************
+Windows PowerShell transcript end
+End time: 20261114223415
+**********************

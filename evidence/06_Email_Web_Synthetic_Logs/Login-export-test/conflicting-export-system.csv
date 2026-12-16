@@ -1,0 +1,14 @@
+time_utc,host,account,event,outcome,detail
+07:55:00,ws15,registrar07,interactive_login,success,managed campus workstation
+08:10:02,files14,backupsvc,ssh_login,success,scheduled job from 10.20.1.10
+08:11:00,files14,backupsvc,file_modified,success,/backup/manifest.txt
+08:15:00,ws15,deployment,software_install,success,approved PDF reader update
+08:16:00,edge01,system,interface_error,recovered,link flap on unused guest uplink
+09:03:10,ws15,registrar07,dns_lookup,success,sso-review.example resolved to 203.0.113.42
+09:03:14,ws15,registrar07,browser_form_submit,success,password field submitted to https://sso-review.example/verify from message M102 link
+09:12:01,portal10,registrar07,login,failed,198.51.100.77 invalid password
+09:12:21,portal10,registrar07,login,success,198.51.100.77 password only MFA exemption policy REG-LEGACY session S81
+09:14:01,portal10,registrar07,export_completed,success,S81 student academic records 240 rows request R81
+09:14:09,portal10,registrar07,export_completed,success,S81 faculty contact directory 65 rows request R82
+09:15:01,portal10,registrar07,research_archive_read,denied,S81 role lacks research access
+09:14:01,portal10,registrar07,export_completed,success,S81 student academic records 241 rows request R81

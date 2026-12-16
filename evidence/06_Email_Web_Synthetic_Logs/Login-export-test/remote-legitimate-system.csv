@@ -1,0 +1,3 @@
+time_utc,host,account,event,outcome,detail
+10:20:00,portal10,registrar07,login,success,198.51.100.78 password only MFA exemption policy REG-LEGACY session S-REMOTE-CONTROL
+10:21:00,portal10,registrar07,export_completed,success,S-REMOTE-CONTROL student academic records 12 rows request C02

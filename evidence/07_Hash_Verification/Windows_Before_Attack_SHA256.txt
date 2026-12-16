@@ -1,0 +1,16 @@
+REDACTED REVIEW COPY
+Original evidence identifier: ORIGINAL/07_Hash_Verification/Windows_Before_Attack_SHA256.txt
+Redaction: collector profile name replaced with <collector> and the local folder path shortened to <case folder>. All other source text is preserved.
+Original SHA-256: 12E8CBB927BAFFA4301C6BE0F1E55CA267CF1D0BD6AEB181D56C298FCC3AA0A5
+
+Windows before-incident forensic acquisition
+VM: CSC404-Windows11 (powered off)
+Method: byte-for-byte copy of the attached VDI; source held read-only with writes excluded
+Source: C:\Users\<collector>\VirtualBox VMs\CSC404-Windows11\CSC404-Windows11.vdi
+Evidence: <case folder>\CSC404_Final_Project\02_Baseline_Evidence\Windows_Before_Attack.vdi
+Started (UTC): 2026-11-14T22:33:01.9165426+00:00
+Verified (UTC): 2026-11-14T22:34:01.8055759+00:00
+Bytes: 18453889024
+Source SHA-256: 96730E4E5F4139E24708B8FD6CBA433D668CE77E3707783DA5560ACB701ECB28
+Evidence SHA-256: 96730E4E5F4139E24708B8FD6CBA433D668CE77E3707783DA5560ACB701ECB28
+Result: identical lengths and hashes; evidence file marked read-only

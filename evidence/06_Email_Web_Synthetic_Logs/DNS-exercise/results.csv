@@ -1,0 +1,3 @@
+packet,time_utc,source,source_port,query,decision
+1,2026-11-06T08:00:01+00:00,10.20.1.15,51001,library.cybertech.example,no match
+2,2026-11-06T09:03:10+00:00,10.20.1.15,51600,sso-review.example,alert

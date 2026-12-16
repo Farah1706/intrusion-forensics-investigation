@@ -1,0 +1,27 @@
+REDACTED REVIEW COPY
+Original evidence identifier: ORIGINAL/10_Followup_Windows_Test/Ubuntu-monitor/Snort-alert-and-provenance.txt
+Redaction: collector profile name replaced with <collector>. All other source text is preserved.
+Original SHA-256: B508E571A98132729AA90841DC0B07CD6DCF57588CAA183146905D0096DD7C5C
+
+November 21 connectivity test | Snort alert and source record
+
+Source VM: CSC404-Ubuntu, confirmed powered off before access.
+Source file: C:\Users\<collector>\VirtualBox VMs\CSC404-Ubuntu\CSC404-Ubuntu.vdi
+Path inside Ubuntu: /var/log/journal/e04790525d174870ba1babb64d0c1146/system.journal
+The virtual disk was opened read-only. The original journal was copied from the filesystem. The source journal and saved copy were independently read and hashed.
+Collected UTC: 2026-11-21T20:31:44+00:00
+Bytes: 8388608
+SHA-256 of original journal and copy: 9cb54b4ff2bf2a5f105a60c754bf405c2f8dbf2c33958ba14c146a9238df4e8f
+
+Journal sequence number: 11399
+Entry offset (decimal bytes): 4375592
+Journal receipt UTC: 2026-11-21T16:11:16.416866+00:00
+_HOSTNAME=csc404-ubuntu
+_MACHINE_ID=e04790525d174870ba1babb64d0c1146
+_BOOT_ID=e5b851bd92ff4995884cab95ba5b3889
+_SYSTEMD_UNIT=csc404-snort.service
+_PID=781
+SYSLOG_IDENTIFIER=snort
+MESSAGE=11/21-16:10:22.470723 [**] [1:1000404:1] "CSC404 lab connectivity check" [**] [Priority: 0] {ICMP} 192.168.77.10 -> 192.168.77.30
+
+The Snort message carries the packet time of 16:10:22.470723 on November 21. The source and destination match the separate Kali ping transcript. This single ICMP alert is evidence of the Kali-to-Ubuntu connectivity check.

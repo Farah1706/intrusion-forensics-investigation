@@ -1,0 +1,5 @@
+time_utc,message_id,sender,recipient,subject,attachment,link,delivery,authentication
+07:50:00,M100,registrar@cybertech.example,registrar07@cybertech.example,Weekly enrollment totals,totals.pdf,,delivered,internal authenticated
+08:40:00,M101,registrar07@cybertech.example,registrar@cybertech.example,Re weekly enrollment totals,,,delivered,internal authenticated
+09:00:00,M102,helpdesk@sso-review.example,registrar07@cybertech.example,Mailbox access expires today,,https://sso-review.example/verify,delivered,SPF pass for sso-review.example
+09:01:00,M103,library@cybertech.example,registrar07@cybertech.example,Library workshop,,https://library.cybertech.example/events,delivered,internal authenticated

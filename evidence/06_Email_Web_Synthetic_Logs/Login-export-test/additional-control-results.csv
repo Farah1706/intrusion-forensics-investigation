@@ -1,0 +1,10 @@
+scenario,session,source,authentication,elapsed_seconds,export_rows,http_status,expected,observed,detector_decisions,matched_expectation,login_utc,export_utc
+External + MFA,S-CTRL-EXT-MFA,198.51.100.77,MFA,60,12,200,NO ALERT,NO ALERT,1,yes,2026-11-06T10:20:00+00:00,2026-11-06T10:21:00+00:00
+Campus + password only,S-CTRL-CAMPUS-PW,10.20.1.15,password only,60,12,200,NO ALERT,NO ALERT,1,yes,2026-11-06T10:20:00+00:00,2026-11-06T10:21:00+00:00
+Five-minute boundary,S-CTRL-300,198.51.100.77,password only,300,12,200,ALERT,ALERT,1,yes,2026-11-06T10:20:00+00:00,2026-11-06T10:25:00+00:00
+Beyond five minutes,S-CTRL-301,198.51.100.77,password only,301,12,200,NO ALERT,NO ALERT,0,yes,2026-11-06T10:20:00+00:00,2026-11-06T10:25:01+00:00
+Daytime two minutes,S-CTRL-300,198.51.100.77,password only,120,12,200,ALERT,ALERT,1,yes,2026-11-06T12:00:00Z,2026-11-06T12:02:00Z
+Cross-midnight two minutes,S-CTRL-300,198.51.100.77,password only,120,12,200,ALERT,ALERT,1,yes,2026-11-06T23:59:00Z,2026-11-07T00:01:00Z
+Cross-midnight five-minute boundary,S-CTRL-300,198.51.100.77,password only,300,12,200,ALERT,ALERT,1,yes,2026-11-06T23:59:00Z,2026-11-07T00:04:00Z
+Cross-midnight beyond five minutes,S-CTRL-300,198.51.100.77,password only,301,12,200,NO ALERT,NO ALERT,0,yes,2026-11-06T23:59:00Z,2026-11-07T00:04:01Z
+Next-day same clock time plus two minutes,S-CTRL-300,198.51.100.77,password only,86520,12,200,NO ALERT,NO ALERT,0,yes,2026-11-06T12:00:00Z,2026-11-07T12:02:00Z

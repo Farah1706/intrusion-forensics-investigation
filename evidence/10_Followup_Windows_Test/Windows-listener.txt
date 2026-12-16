@@ -1,0 +1,2 @@
+﻿2026-11-21T16:09:28.5095873Z Test listener ready at 192.168.77.20:40480. It returns HTTP 403 to an accepted lab request.
+2026-11-21T16:11:21.1505933Z No incoming connection was accepted during the listening interval.

@@ -1,0 +1,7 @@
+Kali UTC 2026-11-21T16:10:23Z
+PING 192.168.77.30 (192.168.77.30) 56(84) bytes of data.
+64 bytes from 192.168.77.30: icmp_seq=1 ttl=64 time=4.14 ms
+
+--- 192.168.77.30 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.144/4.144/4.144/0.000 ms

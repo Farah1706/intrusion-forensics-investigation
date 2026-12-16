@@ -1,0 +1,3 @@
+time_utc,host,account,event,outcome,detail
+10:20:00,portal10,registrar07,login,success,198.51.100.77 password only policy TEST session S-CTRL-301
+10:25:01,portal10,registrar07,export_completed,success,S-CTRL-301 student academic records 12 rows request C02

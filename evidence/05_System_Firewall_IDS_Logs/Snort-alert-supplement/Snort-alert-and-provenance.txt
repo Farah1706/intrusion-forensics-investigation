@@ -1,0 +1,28 @@
+REDACTED REVIEW COPY
+Original evidence identifier: ORIGINAL/05_System_Firewall_IDS_Logs/Snort-alert-supplement/Snort-alert-and-provenance.txt
+Redaction: collector profile name replaced with <collector>. All other source text is preserved.
+Original SHA-256: E6F2B75B2ADD978362CFEA6D329F92300BD0705D3AB17C57A229DC96831F61A0
+
+Original Ubuntu Snort alert recovered from the November 14 connectivity test
+
+Source VM and file
+C:\Users\<collector>\VirtualBox VMs\CSC404-Ubuntu\CSC404-Ubuntu.vdi
+/var/log/journal/e04790525d174870ba1babb64d0c1146/system@1fc4a78ad9af4d9e8055c8f431452102-0000000000000b5b-0006603fdc5ebca8.journal
+Extraction time in UTC 2026-11-21T10:10:36+00:00
+The source VDI was opened read-only. The archived journal was copied from the Ubuntu root filesystem without booting or mounting the VM. SHA-256 was calculated independently from the contained file and the preserved copy.
+Journal length in bytes 8388608
+Ubuntu file and saved copy SHA-256 55d9dd59b8e21b8a7008dbf950306acb425ef063dbf1674ff49630f1cdd4d57a
+
+One journal entry contains the following fields. The MESSAGE line below reproduces the journal field without edits.
+Entry sequence number 3912
+Entry offset in the archived journal (decimal bytes) 4352240
+Journal receipt time in UTC 2026-11-14T17:28:47.179152+00:00
+_HOSTNAME=csc404-ubuntu
+_MACHINE_ID=e04790525d174870ba1babb64d0c1146
+_BOOT_ID=e4249c5f6d294cf7984ee6d870cf927a
+_SYSTEMD_UNIT=csc404-snort.service
+_PID=779
+SYSLOG_IDENTIFIER=snort
+MESSAGE=11/14-17:28:26.709719 [**] [1:1000404:1] "CSC404 lab connectivity check" [**] [Priority: 0] {ICMP} 192.168.77.10 -> 192.168.77.30
+
+The timestamp inside MESSAGE is the Snort packet time. The journal assigned the later receipt time to the same record. This alert documents a connectivity test from Kali to Ubuntu. The original capture was also displayed in 09_Evidence_Screenshots/Kali-to-Ubuntu-monitoring.png.

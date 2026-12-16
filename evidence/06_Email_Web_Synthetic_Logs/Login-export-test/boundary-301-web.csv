@@ -1,0 +1,3 @@
+time_utc,src_ip,method,request_target,status,response_body_bytes,user_agent,session,request_id
+10:19:59,198.51.100.77,POST,/login,200,890,CampusBrowser/1.0,S-CTRL-301,C01
+10:25:00,198.51.100.77,GET,/exports/student-grades.csv,200,2400,CampusBrowser/1.0,S-CTRL-301,C02

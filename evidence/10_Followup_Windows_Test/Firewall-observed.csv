@@ -1,0 +1,4 @@
+"Name","Enabled","DefaultInboundAction","LogBlocked","LogFileName"
+"Domain","True","Block","False","%systemroot%\system32\LogFiles\Firewall\pfirewall.log"
+"Private","True","Block","False","%systemroot%\system32\LogFiles\Firewall\pfirewall.log"
+"Public","True","Block","False","%systemroot%\system32\LogFiles\Firewall\pfirewall.log"

@@ -1,0 +1,36 @@
+November 21 Windows follow-up | Offline filesystem comparison
+
+The preserved gzip archive was opened read-only, decompressed and hashed. The Windows system volume was identified by its Windows\System32 directory. The results below came from the NTFS directory indexes and file records inside the archived VDI.
+
+Before the follow-up
+Archive: Windows_Before_Followup.vdi.gz
+Stored bytes: 10583385678
+Stored SHA-256: 6d0c62c28eb9b470a1721db5c4697369e2a236aa18175c8b616bb1d9ad254164
+Uncompressed VDI bytes: 20368588800
+Uncompressed SHA-256: 38e7fb071139d0fa4823ee85d446d7a6185caf64161888e09074069ff4963685
+Both SHA-256 values and both lengths match Windows_Before_acquisition.txt.
+
+The C:\CSC404 directory contained five long filenames:
+  Simulation-note.txt
+  listening-ports.csv
+  running-services.csv
+  setup-check.pcapng
+  setup-log.txt
+
+C:\CSC404\Followup-Nov21 and C:\CSC404\Followup-Nov21\Visit-note.txt were absent from the allocated directory tree. This comparison checks ordinary filesystem paths.
+
+After the follow-up
+Archive: Windows_After_Followup.vdi.gz
+Stored bytes: 10579823431
+Stored SHA-256: e99f104d43e3650ee8a6fdf7aa71996c3b3f23c7b5230a162271a213b39bfff1
+Uncompressed VDI bytes: 20433600512
+Uncompressed SHA-256: 18b2f08da6e0fe1a7854f81db7f7047618dcb5f0261f35a763e550939c5bb62d
+Both SHA-256 values and both lengths match Windows_After_acquisition.txt.
+
+Read-only NTFS inspection of the verified after image found C:\CSC404\Followup-Nov21, MFT directory record 151840. The directory contained nine files. Its Visit-note.txt was MFT record 152543. The 135-byte file recovered from that record had SHA-256 BBFD1316427D114FD0F1845BD0958B3332DA9C8C6655593A062CACD722CF10ED. The content digest matches both the separate exported note and the Windows guest's Visit-note-metadata.csv. This verifies the target path was absent before the test and present afterward. It does not identify every change elsewhere on the workstation.
+
+The following original files from Windows\System32\winevt\Logs in the after image were exported into Windows-events. Each exported file was independently hashed. The byte lengths and SHA-256 values are:
+
+Application.evtx  1118208  FC30B5F2B81C6C74AEADC92BD851E26A5F3BDB1BD3828BB770A84F1308E087BB
+Security.evtx     3215360  129A4846EB68FDADC66961F3A7DF60158A94392EE60D76C445FEBBBFF72C15F2
+System.evtx       1118208  82F73E2F435D1A142EF6C0F1EFB359A18E15358B7238913C0316E999E2DD5357

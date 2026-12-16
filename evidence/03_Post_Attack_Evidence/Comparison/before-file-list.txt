@@ -1,0 +1,4 @@
+CSC404\setup-log.txt
+CSC404\setup-check.pcapng
+CSC404\running-services.csv
+CSC404\listening-ports.csv

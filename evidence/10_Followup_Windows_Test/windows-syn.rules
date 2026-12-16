@@ -1,0 +1,1 @@
+alert tcp 192.168.77.10 41444 -> 192.168.77.20 40480 (msg:"CSC404 observed SYN attempt"; flow:stateless; flags:S; sid:1000406; rev:1;)

@@ -1,0 +1,18 @@
+[Sat Nov 14 13:53:31.177078 2026] [mpm_event:notice] [pid 2942:tid 129266820712320] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 13:53:31.177148 2026] [core:notice] [pid 2942:tid 129266820712320] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 13:55:38.912268 2026] [mpm_event:notice] [pid 2942:tid 129266820712320] AH00492: caught SIGWINCH, shutting down gracefully
+[Sat Nov 14 13:55:39.145218 2026] [mpm_event:notice] [pid 4886:tid 133262003836800] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 13:55:39.145339 2026] [core:notice] [pid 4886:tid 133262003836800] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 14:09:10.388606 2026] [mpm_event:notice] [pid 4886:tid 133262003836800] AH00492: caught SIGWINCH, shutting down gracefully
+[Sat Nov 14 14:09:10.577388 2026] [mpm_event:notice] [pid 42400:tid 123246583183232] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 14:09:10.577462 2026] [core:notice] [pid 42400:tid 123246583183232] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 17:24:15.534089 2026] [mpm_event:notice] [pid 42400:tid 123246583183232] AH00492: caught SIGWINCH, shutting down gracefully
+[Sat Nov 14 17:27:54.660744 2026] [mpm_event:notice] [pid 882:tid 135423473194880] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 17:27:54.667529 2026] [core:notice] [pid 882:tid 135423473194880] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 17:28:38.566081 2026] [mpm_event:notice] [pid 882:tid 135423473194880] AH00492: caught SIGWINCH, shutting down gracefully
+[Sat Nov 14 17:32:27.157849 2026] [mpm_event:notice] [pid 910:tid 134513299040128] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 17:32:27.226551 2026] [core:notice] [pid 910:tid 134513299040128] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 17:39:06.935958 2026] [mpm_event:notice] [pid 910:tid 134513299040128] AH00492: caught SIGWINCH, shutting down gracefully
+[Sat Nov 14 18:18:51.430203 2026] [mpm_event:notice] [pid 887:tid 126652322563968] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Sat Nov 14 18:18:51.487935 2026] [core:notice] [pid 887:tid 126652322563968] AH00094: Command line: '/usr/sbin/apache2'
+[Sat Nov 14 18:44:20.401133 2026] [mpm_event:notice] [pid 887:tid 126652322563968] AH00492: caught SIGWINCH, shutting down gracefully

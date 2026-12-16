@@ -1,0 +1,1 @@
+alert udp any any -> any 53 (msg:"CSC404 DNS case indicator"; content:"|0A|sso-review|07|example|00|",offset 12,depth 20,nocase; sid:1000405; rev:1;)

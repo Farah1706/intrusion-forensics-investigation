@@ -1,0 +1,12 @@
+Windows before the follow-up firewall and harmless file test
+VM: CSC404-Windows11
+Source VDI: CSC404-Windows11.vdi
+Method: streamed the powered-off working VDI into an independent lossless gzip file. Checked the VM was off before and after copying; independently streamed the decompressed copy back through SHA-256.
+Start UTC: 2026-11-21T15:53:49+00:00
+Verified UTC: 2026-11-21T16:02:31+00:00
+Raw VDI bytes: 20368588800
+Stored gzip bytes: 10583385678
+Source SHA-256: 38e7fb071139d0fa4823ee85d446d7a6185caf64161888e09074069ff4963685
+Decompressed copy SHA-256: 38e7fb071139d0fa4823ee85d446d7a6185caf64161888e09074069ff4963685
+Gzip file SHA-256: 6d0c62c28eb9b470a1721db5c4697369e2a236aa18175c8b616bb1d9ad254164
+File: Windows_Before_Followup.vdi.gz

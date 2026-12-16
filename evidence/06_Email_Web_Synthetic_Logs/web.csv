@@ -1,0 +1,10 @@
+time_utc,src_ip,method,request_target,status,response_body_bytes,user_agent,session,request_id
+08:05:00,192.0.2.12,GET,/,200,2020,CampusBrowser/1.0,,R01
+08:23:00,198.51.100.61,GET,/search?q=%27%20OR%201%3D1--,403,120,Probe/1.0,,R02
+08:23:02,198.51.100.61,GET,/search?q=%3Cscript%3Ealert(1)%3C/script%3E,403,120,Probe/1.0,,R03
+08:23:05,198.51.100.61,GET,/static/..%2F..%2Fetc%2Fpasswd,403,120,Probe/1.0,,R04
+09:12:00,198.51.100.77,POST,/login,401,204,BrowserX/2.0,,R79
+09:12:20,198.51.100.77,POST,/login,200,890,BrowserX/2.0,S81,R80
+09:14:00,198.51.100.77,GET,/exports/student-grades.csv,200,48000,BrowserX/2.0,S81,R81
+09:14:08,198.51.100.77,GET,/exports/faculty-contacts.csv,200,12400,BrowserX/2.0,S81,R82
+09:15:00,198.51.100.77,GET,/research/archive,403,180,BrowserX/2.0,S81,R83

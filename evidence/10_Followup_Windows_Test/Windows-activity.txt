@@ -1,0 +1,8 @@
+﻿2026-11-21T16:06:30.2498203Z Preparation started; hostname=CSC404-WIN address=192.168.77.20 note absent
+2026-11-21T16:07:32.5927286Z Restored original firewall logging settings and verified the temporary rule was removed.
+2026-11-21T16:09:16.7136142Z Observation run started with existing firewall configuration. Verified that no supplemental test rule is active.
+2026-11-21T16:09:42.2435322Z Starting normal GET http://192.168.77.30/?csc404=nov21-followup
+2026-11-21T16:09:45.3502451Z Received HTTP 200 from the university page.
+2026-11-21T16:09:46.8173269Z Created and hashed the local visit note.
+2026-11-21T16:09:55.7435628Z Windows event logs will be recovered read-only from the powered-off after image.
+2026-11-21T16:10:15.4808968Z Observation completed. No firewall rule or policy was added during this run.

@@ -1,0 +1,16 @@
+REDACTED REVIEW COPY
+Original evidence identifier: ORIGINAL/07_Hash_Verification/Windows_After_Attack_SHA256.txt
+Redaction: collector profile name replaced with <collector> and the local folder path shortened to <case folder>. All other source text is preserved.
+Original SHA-256: 05CFB0B73E8203A8B0DD19DFE964EA89E01EFB23BC3D81B305310D4E1D919F83
+
+Windows after the benign simulation
+VM: CSC404-Windows11 (powered off)
+Method: independent byte-for-byte copy; source held read-only with writes excluded
+Source: C:\Users\<collector>\VirtualBox VMs\CSC404-Windows11\CSC404-Windows11.vdi
+Evidence: <case folder>\CSC404_Final_Project\03_Post_Attack_Evidence\Windows_After_Attack.vdi
+Started (UTC): 2026-11-14T23:14:03.5408568+00:00
+Verified (UTC): 2026-11-14T23:15:15.7479123+00:00
+Bytes: 18453889024
+Source SHA-256: 29794E9FB587ECFDE5F9AA4D7D4767AB39753F5B20A945E09D0819F351C44616
+Evidence SHA-256: 29794E9FB587ECFDE5F9AA4D7D4767AB39753F5B20A945E09D0819F351C44616
+Result: source and copy matched; evidence file marked read-only
